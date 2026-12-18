@@ -18,15 +18,16 @@
           </div>
           <div class="flex flex-col gap-4 md:grow-6">
             <p>
-              I’m an engineer and entrepreneur. I ship end-to-end products — from ideation to
-              deployment. I also freelance, building websites and web experiences for small
-              businesses. Currently exploring the intersection of media and e-learning platforms. I
-              write also produce shorts and podcast.
+              I am a project coordinator with experience in design, development, and
+              entrepreneurship. I ship end-to-end products from ideation to deployment. I also
+              freelance, building websites and web experiences for small and middle-size businesses.
+              Currently exploring the intersection of media and e-learning platforms. I produce
+              shorts videos and podcasts.
             </p>
             <ul class="flex gap-2">
-              <li>Engineer</li>
-              <li>Entrepreneur</li>
-              <li>Social media / Podcast producer</li>
+              <li>Coordinator</li>
+              <li>Digital</li>
+              <li>Print</li>
             </ul>
           </div>
         </div>
