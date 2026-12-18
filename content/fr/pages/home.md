@@ -1,7 +1,7 @@
 ---
 title: 'Clémence Lemaire Courageux'
-intro: 'Software Engineer, ancienne UX/UI designer'
-heroText: 'Je design et développe des websites et softwares avec Nuxt.js et TypeScript, depuis la conceptualisation au déploiement.'
+intro: 'Coordinatrice de projets, ancienne UX/UI designer. Fullstack developpeuse pendant mon temps libre.'
+heroText: 'Je design et développe des websites et softwares depuis la conceptualisation au déploiement.'
 work: 'Projets'
 activities: 'Latest activities'
 # Chronologie (réutilisée pour le composant Timeline.vue)
