@@ -17,4 +17,4 @@ timeline:
     description: "Première étape d'actualitation du preojet avecn actualisation Tailwind et autre module."
 ---
 
-I’m an engineer and entrepreneur. I ship end-to-end products from ideation to deployment. I build websites and web experiences for small businesses. Currently exploring the intersection of media and e-learning platforms. I write also produce shorts and podcast.
+am a project coordinator with experience in design, development, and entrepreneurship. I ship end-to-end products from ideation to deployment. I work primarily with small and medium-sized enterprises, and my expertise spans both digital and print projects. I am currently exploring the intersections between media platforms and e-learning platforms. Additionally, I produce short-form content and podcasts.

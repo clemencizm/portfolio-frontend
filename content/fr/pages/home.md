@@ -17,4 +17,4 @@ timeline:
     description: "Première étape d'actualitation du preojet avecn actualisation Tailwind et autre module."
 ---
 
-Je suis développeuse et entrepreneure. Je conçois et réalise des produits de A à Z, de la phase d’idéation jusqu’au déploiement. Je crée des sites web et des expériences numériques pour de petites entreprises. J’explore actuellement les rapprochements entre les plateformes médias et les plateformes d’apprentissage en ligne. Par ailleurs, je rédige des contenus et je produis des formats courts ainsi que des podcasts.
+Je suis coordinatrice de projet avec de l'expérience en design, développemenet et entreprenariat. Je conçois et réalise des produits de A à Z, de la phase d’idéation jusqu’au déploiement. Je travaille principalement pour des petites et moyennes entreprises. Mes connaissances couvrent des projets numériques et imprimés. J’explore actuellement les rapprochements entre les plateformes médias et les plateformes d’apprentissage en ligne. Par ailleurs, je produis des formats courts ainsi que des podcasts.

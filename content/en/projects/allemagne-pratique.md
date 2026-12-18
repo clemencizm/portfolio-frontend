@@ -8,7 +8,7 @@ featured: true
 order: 3
 
 # Liens
-prodUrl: 'https://allemagne-pratique.org/'
+prodUrl: 'https://www.allemagne-pratique.org/'
 demoUrl: null
 repoUrl: 'https://github.com/berlin-insoumise/allemagne-pratique'
 videoUrl: null # à ajouter si vous filmez une démo
