@@ -18,7 +18,7 @@ const route = useRoute()
           <a
             rel="noopener"
             :class="linkClass"
-            href="/resume/CV-ClemenceLemaire-engineer-EN.pdf"
+            href="/resume/CV-ClemenceLemaire-CoordinatorProductOwner-EN.pdf"
             target="_blank"
             >Curriculum</a
           >
