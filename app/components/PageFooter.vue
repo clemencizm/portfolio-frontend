@@ -18,16 +18,14 @@
           </div>
           <div class="flex flex-col gap-4 md:grow-6">
             <p>
-              I am a project coordinator with experience in design, development, and
-              entrepreneurship. I ship end-to-end products from ideation to deployment. I also
-              freelance, building websites and web experiences for small and middle-size businesses.
-              Currently exploring the intersection of media and e-learning platforms. I produce
-              shorts videos and podcasts.
+              Currently exploring the intersection of media and e-learning platforms and
+              gamification. I love to learn, so I produce short videos and podcasts, and I repair
+              bikes.
             </p>
             <ul class="flex gap-2">
-              <li>Coordinator</li>
-              <li>Digital</li>
-              <li>Print</li>
+              <li>Frontend engineer</li>
+              <li>Organised</li>
+              <li>Target and Quality focused</li>
             </ul>
           </div>
         </div>
